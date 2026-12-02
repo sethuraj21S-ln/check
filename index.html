@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirLinksin | Sign in</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+
+  <!-- LEFT: branding + illustration -->
+  <section class="hero" aria-label="AirLinksin">
+    <div class="cloud c4"><svg viewBox="0 0 120 60"><path d="M20 52a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 32 10 14 14 0 0 1 4 28z" fill="#6f8bd0"/></svg></div>
+    <div class="cloud c1"><svg viewBox="0 0 120 60"><path d="M20 52a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 32 10 14 14 0 0 1 4 28z" fill="#fff"/></svg></div>
+    <div class="cloud c2"><svg viewBox="0 0 120 60"><path d="M20 52a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 32 10 14 14 0 0 1 4 28z" fill="#8aa3dc"/></svg></div>
+    <div class="cloud c3"><svg viewBox="0 0 120 60"><path d="M20 52a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 32 10 14 14 0 0 1 4 28z" fill="#6f8bd0"/></svg></div>
+    <div class="cloud c5"><svg viewBox="0 0 120 60"><path d="M20 52a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 32 10 14 14 0 0 1 4 28z" fill="#8aa3dc"/></svg></div>
+
+    <div class="hero-text">
+      <div class="brand">AirLinksin</div>
+      <p class="tagline">Smart Logistics, Courier &amp; Drone Delivery Platform.</p>
+    </div>
+
+    <!-- Delivery drone -->
+    <div class="drone" aria-hidden="true">
+      <svg viewBox="0 0 220 150">
+        <ellipse cx="38" cy="20" rx="36" ry="5" fill="#fff"/>
+        <ellipse cx="182" cy="14" rx="36" ry="5" fill="#fff"/>
+        <path d="M38 24 L92 56 M182 18 L128 56" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+        <rect x="78" y="46" width="64" height="32" rx="14" fill="#fff"/>
+        <circle cx="110" cy="62" r="9" fill="#1a62e0"/>
+        <circle cx="110" cy="62" r="4" fill="#0a2a6e"/>
+        <path d="M92 78 L84 98 M128 78 L136 98" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        <path d="M110 78 V94" stroke="#fff" stroke-width="3"/>
+        <rect x="94" y="94" width="32" height="30" rx="3" fill="#e4ebff"/>
+        <path d="M110 94 V124 M94 109 H126" stroke="#8aa3dc" stroke-width="3"/>
+      </svg>
+    </div>
+
+    <!-- City skyline + bridge -->
+    <div class="skyline" aria-hidden="true">
+      <svg viewBox="0 0 900 340" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <pattern id="win" width="12" height="14" patternUnits="userSpaceOnUse">
+            <rect x="2" y="3" width="7" height="8" fill="#2a56c4"/>
+          </pattern>
+          <pattern id="winL" width="12" height="14" patternUnits="userSpaceOnUse">
+            <rect x="2" y="3" width="7" height="8" fill="#5b82e6"/>
+          </pattern>
+        </defs>
+        <!-- far buildings -->
+        <g fill="#3a62c8" opacity=".55">
+          <rect x="20" y="170" width="30" height="110"/><rect x="150" y="150" width="26" height="130"/>
+          <rect x="250" y="140" width="30" height="140"/><rect x="560" y="150" width="28" height="130"/>
+          <rect x="800" y="150" width="34" height="130"/><rect x="860" y="190" width="30" height="90"/>
+        </g>
+        <!-- near buildings -->
+        <g>
+          <rect x="30" y="215" width="50" height="65" fill="#e4ebff"/><rect x="30" y="215" width="50" height="65" fill="url(#win)"/>
+          <rect x="95" y="190" width="42" height="90" fill="#c9d6ff"/><rect x="95" y="190" width="42" height="90" fill="url(#win)"/>
+          <rect x="165" y="170" width="44" height="110" fill="#e4ebff"/><rect x="165" y="170" width="44" height="110" fill="url(#win)"/>
+          <rect x="225" y="205" width="44" height="75" fill="#c9d6ff"/><rect x="225" y="205" width="44" height="75" fill="url(#win)"/>
+          <rect x="290" y="150" width="66" height="130" fill="#b3c5fa"/><rect x="290" y="150" width="66" height="130" fill="url(#win)"/>
+          <rect x="375" y="215" width="52" height="65" fill="#e4ebff"/><rect x="375" y="215" width="52" height="65" fill="url(#win)"/>
+          <rect x="520" y="190" width="40" height="90" fill="#c9d6ff"/><rect x="520" y="190" width="40" height="90" fill="url(#win)"/>
+          <rect x="580" y="130" width="90" height="150" fill="#f2f5ff"/><rect x="580" y="130" width="90" height="150" fill="url(#win)"/>
+          <rect x="690" y="195" width="46" height="85" fill="#c9d6ff"/><rect x="690" y="195" width="46" height="85" fill="url(#win)"/>
+          <rect x="755" y="170" width="44" height="110" fill="#e4ebff"/><rect x="755" y="170" width="44" height="110" fill="url(#win)"/>
+          <rect x="820" y="205" width="60" height="75" fill="#b3c5fa"/><rect x="820" y="205" width="60" height="75" fill="url(#win)"/>
+        </g>
+        <!-- trees -->
+        <g fill="#0f4f78">
+          <circle cx="110" cy="268" r="16"/><circle cx="250" cy="268" r="16"/>
+          <circle cx="440" cy="266" r="18"/><circle cx="545" cy="268" r="16"/>
+          <circle cx="670" cy="266" r="18"/><circle cx="745" cy="268" r="16"/>
+        </g>
+        <!-- street lamps -->
+        <g stroke="#cfdcff" stroke-width="3" fill="none" stroke-linecap="round">
+          <path d="M60 280 V210 Q60 195 85 198"/><path d="M330 280 V120 Q330 100 365 106"/><path d="M845 280 V80 Q845 62 805 70"/>
+        </g>
+        <g fill="#fff"><circle cx="85" cy="198" r="4"/><circle cx="365" cy="106" r="4"/><circle cx="805" cy="70" r="4"/></g>
+        <!-- bridge / road -->
+        <rect x="0" y="278" width="900" height="10" fill="#9db3f7"/>
+        <polygon points="0,288 900,288 900,310 0,326" fill="#6f8fe8"/>
+        <path d="M0 304 L900 296" stroke="#e4ebff" stroke-width="2" stroke-dasharray="26 18"/>
+        <rect x="0" y="322" width="900" height="18" fill="#4a6fd6"/>
+        <g fill="#3a5cc2"><rect x="70" y="326" width="40" height="14"/><rect x="330" y="326" width="40" height="14"/><rect x="600" y="326" width="40" height="14"/></g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- RIGHT: sign in form -->
+  <section class="panel">
+    <div class="card">
+      <h1>Sign in</h1>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label class="lbl" for="user">Email or username</label>
+          <input type="text" id="user" name="user" placeholder="Enter your email or username." autocomplete="username">
+        </div>
+
+        <div class="field">
+          <label class="lbl" for="pass">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="pass" name="pass" placeholder="Enter your password." autocomplete="current-password">
+            <button type="button" class="toggle" id="togglePass" aria-label="Show password">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" id="eyeIcon">
+                <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="row">
+          <label class="remember"><input type="checkbox" name="remember"> Remember me</label>
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Sign In</button>
+
+        <div class="divider">OR</div>
+
+        <button type="button" class="btn btn-google">
+          <svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/>
+            <path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z"/>
+            <path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/>
+          </svg>
+          Continue with Google
+        </button>
+
+        <p class="signup">Don't have an account? <a href="#">Create an account</a></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
